@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "releasedAt": "2026-10-05",
-  "notes": "Waiter order screen redesigned around coloured category boxes with a 15-colour palette, Light/Dark/System appearance support, sharp-cornered outlined boxes, walls in the floor-plan editor, and a fix for a login dead-end when using a magic link on a new device.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.4.0.zip",
-  "sha256": "B8E16606E1E13EA0A96B68715F1E51E5732FA8F757472482F6F8C7CFCF478902",
+  "version": "1.6.0",
+  "releasedAt": "2026-12-02",
+  "notes": "Customer memberships with member prices and member codes (from 1.5.0), NFC check-in at the counter, digital stamp cards (member and anonymous), loyalty points earned on spend and redeemed at payment, table NFC tags that attach the customer to the table's bill, Google Wallet cards with live updates, better phone speech recognition, a refreshed light-theme look (now SCJ POS), and sharper launcher text on scaled displays.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.6.0.zip",
+  "sha256": "B9DE742DAD4306ED271CB8DF8BBC9EC3B63B5A19E7383C5A0E1C2279B0D69634",
   "minLauncherVersion": "1.0.0"
 }
