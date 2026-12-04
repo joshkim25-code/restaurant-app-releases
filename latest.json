@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
-  "releasedAt": "2026-12-02",
-  "notes": "Customer memberships with member prices and member codes (from 1.5.0), NFC check-in at the counter, digital stamp cards (member and anonymous), loyalty points earned on spend and redeemed at payment, table NFC tags that attach the customer to the table's bill, Google Wallet cards with live updates, better phone speech recognition, a refreshed light-theme look (now SCJ POS), and sharper launcher text on scaled displays.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.6.0.zip",
-  "sha256": "B9DE742DAD4306ED271CB8DF8BBC9EC3B63B5A19E7383C5A0E1C2279B0D69634",
+  "version": "1.6.1",
+  "releasedAt": "2026-12-04",
+  "notes": "Fixed NFC tag and QR code links (sign-up, stamp cards, stamp tag, check-in, table tags) pointing at localhost on newly set-up computers - they now always use the online customer portal. Rewrite or reprint any tags or QR codes that were created with a localhost link.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.6.1.zip",
+  "sha256": "B35FDFDDCB631D848D77EC8FD8FAC1BCB033B4CC50BACF933FB0CC2FDC15C4F5",
   "minLauncherVersion": "1.0.0"
 }
