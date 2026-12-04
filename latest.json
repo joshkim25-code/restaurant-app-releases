@@ -1,8 +1,8 @@
 {
-  "version": "1.7.0",
+  "version": "1.7.1",
   "releasedAt": "2026-12-04",
-  "notes": "Fixed customer sign-ups, NFC check-ins, stamp cards, table tags, AI phone bookings and takeaway orders not reaching the app on newly set-up computers, and cloud backup not running there. Each computer now connects to the cloud with its own secure key, fetched automatically at sign-in. On a computer that was already set up, sign out and sign back in once after this update.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.7.0.zip",
-  "sha256": "ED2D613C3850EEA711FBDA37FA2203E7763FB09E28E68FCCF803033EE6198221",
+  "notes": "Reports now show every item sold (sortable by quantity or revenue, with the change vs the previous period), the busiest hours and days of the week, and the most popular add-ons. Fixed late-evening sales sometimes counting towards the next day in Revenue by day.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.7.1.zip",
+  "sha256": "D886AB93305A877984C424D6AB913E3027BA6B16505013EF230E726800621F7D",
   "minLauncherVersion": "1.0.0"
 }
