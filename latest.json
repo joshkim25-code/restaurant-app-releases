@@ -1,8 +1,8 @@
 {
-  "version": "1.6.1",
+  "version": "1.7.0",
   "releasedAt": "2026-12-04",
-  "notes": "Fixed NFC tag and QR code links (sign-up, stamp cards, stamp tag, check-in, table tags) pointing at localhost on newly set-up computers - they now always use the online customer portal. Rewrite or reprint any tags or QR codes that were created with a localhost link.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.6.1.zip",
-  "sha256": "B35FDFDDCB631D848D77EC8FD8FAC1BCB033B4CC50BACF933FB0CC2FDC15C4F5",
+  "notes": "Fixed customer sign-ups, NFC check-ins, stamp cards, table tags, AI phone bookings and takeaway orders not reaching the app on newly set-up computers, and cloud backup not running there. Each computer now connects to the cloud with its own secure key, fetched automatically at sign-in. On a computer that was already set up, sign out and sign back in once after this update.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.7.0.zip",
+  "sha256": "ED2D613C3850EEA711FBDA37FA2203E7763FB09E28E68FCCF803033EE6198221",
   "minLauncherVersion": "1.0.0"
 }
