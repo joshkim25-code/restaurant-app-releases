@@ -1,8 +1,8 @@
 {
-  "version": "1.7.1",
-  "releasedAt": "2026-12-04",
-  "notes": "Reports now show every item sold (sortable by quantity or revenue, with the change vs the previous period), the busiest hours and days of the week, and the most popular add-ons. Fixed late-evening sales sometimes counting towards the next day in Revenue by day.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.7.1.zip",
-  "sha256": "D886AB93305A877984C424D6AB913E3027BA6B16505013EF230E726800621F7D",
+  "version": "1.8.0",
+  "releasedAt": "2026-12-05",
+  "notes": "Split the bill equally or by item, each person paying their own way with their own tip and receipt. Edit a whole order in one screen, save bill and item discounts with a preview, and send the full order to the kitchen again. The category list scrolls on its own, Card is the default payment method, the bill and kitchen tickets can have different text sizes, and menu/tables/settings now sync between all your devices.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.8.0.zip",
+  "sha256": "09107201702BAA851D7E3E27A07BC8C9854274B5AF42C339BE4465D6BE615A52",
   "minLauncherVersion": "1.0.0"
 }
