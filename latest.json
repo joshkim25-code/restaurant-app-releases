@@ -1,8 +1,8 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "releasedAt": "2026-12-05",
-  "notes": "Split the bill equally or by item, each person paying their own way with their own tip and receipt. Edit a whole order in one screen, save bill and item discounts with a preview, and send the full order to the kitchen again. The category list scrolls on its own, Card is the default payment method, the bill and kitchen tickets can have different text sizes, and menu/tables/settings now sync between all your devices.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.8.0.zip",
-  "sha256": "09107201702BAA851D7E3E27A07BC8C9854274B5AF42C339BE4465D6BE615A52",
+  "notes": "A Remove button on each item in Edit order. Every loyalty sign-up now gets a member number, and numbers given out online work in the member search on every device. A QR code next to every NFC tag link in Settings > Memberships, so you can copy the link to your phone and write tags without typing.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.8.1.zip",
+  "sha256": "21E716D7B91EEADB067AE552940EB5D1B13A4860C43FC10B17C6951FE4B707BA",
   "minLauncherVersion": "1.0.0"
 }
