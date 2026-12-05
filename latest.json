@@ -1,8 +1,8 @@
 {
-  "version": "1.8.2",
+  "version": "1.8.3",
   "releasedAt": "2026-12-05",
-  "notes": "New order screen that fits on one screen: the current round on the left, categories in the middle, the menu on the right, and check-in, members, sent rounds and the bill along the bottom. Each part scrolls on its own.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.8.2.zip",
-  "sha256": "0F4B6A1A097641C8C28C7935237A429ECDD02D3ABDB2FDEFE6F083BC73CB082E",
+  "notes": "Order screen: the rounds already sent, check-in and member details now sit in the left column under the current round. Only the close-bill section (discount, totals, payment, tip) stays along the bottom.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.8.3.zip",
+  "sha256": "7D715DCF114DB580DD7816A69811B665336555586B31E5C980AD8875E1187CAB",
   "minLauncherVersion": "1.0.0"
 }
