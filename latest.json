@@ -1,8 +1,8 @@
 {
-  "version": "1.8.1",
+  "version": "1.8.2",
   "releasedAt": "2026-12-05",
-  "notes": "A Remove button on each item in Edit order. Every loyalty sign-up now gets a member number, and numbers given out online work in the member search on every device. A QR code next to every NFC tag link in Settings > Memberships, so you can copy the link to your phone and write tags without typing.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.8.1.zip",
-  "sha256": "21E716D7B91EEADB067AE552940EB5D1B13A4860C43FC10B17C6951FE4B707BA",
+  "notes": "New order screen that fits on one screen: the current round on the left, categories in the middle, the menu on the right, and check-in, members, sent rounds and the bill along the bottom. Each part scrolls on its own.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.8.2.zip",
+  "sha256": "0F4B6A1A097641C8C28C7935237A429ECDD02D3ABDB2FDEFE6F083BC73CB082E",
   "minLauncherVersion": "1.0.0"
 }
