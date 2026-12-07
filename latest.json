@@ -1,8 +1,8 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "releasedAt": "2026-12-07",
-  "notes": "Discounts now open in their own window (the Discount button by Close bill): a discount on the whole bill that can skip set items, one discount on every item that isn't a set, or a discount per item. Menu has a new \"Set item\" switch for set menus. Order screen: \"Print waiter copy\" prints the whole order on the receipt printer only (nothing goes to the kitchen), and the Print receipt button is bigger.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.9.0.zip",
-  "sha256": "8EA178D409F180629F6B0EA202B3B081DFEA490CF2BC4D403269598BB0101ED7",
+  "notes": "Close bill is more compact: Discount, Edit order, Split bill, Print waiter copy, Send full order to kitchen and Print receipt sit in one row, and the totals are in their own small box beside the payment fields. The Discount window, Menu Customize and the item options picker are wider, with their sections side by side, so they fit without scrolling.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.9.1.zip",
+  "sha256": "F7AF54BB6C417FC07512134E9689C08D813B311C2A2D16C35145DDA90FF7FAC6",
   "minLauncherVersion": "1.0.0"
 }
