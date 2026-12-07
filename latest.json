@@ -1,8 +1,8 @@
 {
-  "version": "1.8.3",
-  "releasedAt": "2026-12-05",
-  "notes": "Order screen: the rounds already sent, check-in and member details now sit in the left column under the current round. Only the close-bill section (discount, totals, payment, tip) stays along the bottom.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.8.3.zip",
-  "sha256": "7D715DCF114DB580DD7816A69811B665336555586B31E5C980AD8875E1187CAB",
+  "version": "1.9.0",
+  "releasedAt": "2026-12-07",
+  "notes": "Discounts now open in their own window (the Discount button by Close bill): a discount on the whole bill that can skip set items, one discount on every item that isn't a set, or a discount per item. Menu has a new \"Set item\" switch for set menus. Order screen: \"Print waiter copy\" prints the whole order on the receipt printer only (nothing goes to the kitchen), and the Print receipt button is bigger.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.9.0.zip",
+  "sha256": "8EA178D409F180629F6B0EA202B3B081DFEA490CF2BC4D403269598BB0101ED7",
   "minLauncherVersion": "1.0.0"
 }
