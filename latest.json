@@ -1,8 +1,8 @@
 {
-  "version": "1.10.0",
-  "releasedAt": "2026-12-07",
-  "notes": "Past receipts: \"Edit payment\" fixes how a bill was paid, the tip and how the tip was paid (per payment for split bills), and \"Reopen to edit order\" puts a paid bill back on its table to change the food and close it again - points are worked out again and it keeps its original date. Tips: an amount typed in the Custom box now counts without clicking \"Custom\", and a new \"Set tip\" button shows the tip and total with tip before closing.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.10.0.zip",
-  "sha256": "84757CFFCBDC52BE03D23059DA6DA2A9F463DD8AEF3D5419BBD703295F3F844E",
+  "version": "1.11.0",
+  "releasedAt": "2026-12-10",
+  "notes": "Waiter phones: waiters can take orders on their own phone over the restaurant Wi-Fi. In Settings > Waiter Phones, press \"Pair a phone\" and scan the QR code. A paired phone can open tables, add items, send rounds to the kitchen and see check-ins and reservations, but can't close bills or change settings. The order screen has a phone layout, the table screen shows the real floor plan scaled to fit, and the app can be added to the phone's home screen. New installs open port 3000 for phones automatically; existing machines run scripts\\allow-waiter-phones.bat once.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.11.0.zip",
+  "sha256": "34A0314BB4013B1CB17F6E5507E9E71532AFE84068E14644E554C4670AD3D47D",
   "minLauncherVersion": "1.0.0"
 }
