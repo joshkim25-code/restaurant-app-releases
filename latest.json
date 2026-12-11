@@ -1,8 +1,8 @@
 {
-  "version": "1.12.1",
+  "version": "1.12.2",
   "releasedAt": "2026-12-11",
-  "notes": "Order screen (POS and waiter phones): any item in the current round can now get a note for the kitchen (Add note under the item), not only items with options. Also from 1.12.0: waiter phones can split bills (equally or by item), record payments and tips, and print receipts.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.12.1.zip",
-  "sha256": "577D651D592906A3130EEBE77A25D89596C619E1A5B7ACCE9E1D83E4106F48CE",
+  "notes": "Waiter phones: when the app is added to the iPhone home screen, the top bar (including the buttons to go back) is no longer hidden under the status bar.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.12.2.zip",
+  "sha256": "7391E14EFE37056029DF2D26B8C9E3FB61B6246CB4875F386A4DABA986A0396D",
   "minLauncherVersion": "1.0.0"
 }
