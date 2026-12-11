@@ -1,8 +1,8 @@
 {
-  "version": "1.11.0",
-  "releasedAt": "2026-12-10",
-  "notes": "Waiter phones: waiters can take orders on their own phone over the restaurant Wi-Fi. In Settings > Waiter Phones, press \"Pair a phone\" and scan the QR code. A paired phone can open tables, add items, send rounds to the kitchen and see check-ins and reservations, but can't close bills or change settings. The order screen has a phone layout, the table screen shows the real floor plan scaled to fit, and the app can be added to the phone's home screen. New installs open port 3000 for phones automatically; existing machines run scripts\\allow-waiter-phones.bat once.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.11.0.zip",
-  "sha256": "34A0314BB4013B1CB17F6E5507E9E71532AFE84068E14644E554C4670AD3D47D",
+  "version": "1.12.0",
+  "releasedAt": "2026-12-11",
+  "notes": "Waiter phones can now split a bill (equally or by item), record each person's payment and tip, and print receipts, including each person's receipt on a split bill. Editing a paid bill's payment and reopening bills stay on the POS computer.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.12.0.zip",
+  "sha256": "8C732BBACF99A62A2E19A1C92E45E4D5C4208602992B60095F41B3FC3B7E1F14",
   "minLauncherVersion": "1.0.0"
 }
