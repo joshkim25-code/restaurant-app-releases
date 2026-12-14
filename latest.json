@@ -1,8 +1,8 @@
 {
-  "version": "1.12.2",
-  "releasedAt": "2026-12-11",
-  "notes": "Waiter phones: when the app is added to the iPhone home screen, the top bar (including the buttons to go back) is no longer hidden under the status bar.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.12.2.zip",
-  "sha256": "7391E14EFE37056029DF2D26B8C9E3FB61B6246CB4875F386A4DABA986A0396D",
+  "version": "1.12.3",
+  "releasedAt": "2026-12-14",
+  "notes": "Waiter phones: the \"Back to menu\" button on the order panel (where submitted rounds are) is no longer hidden under the iPhone status bar, and stays at the top while you scroll. Close buttons on popups are kept clear of it too.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.12.3.zip",
+  "sha256": "D8F90DF9409337979E11BF8AC1019FB9D632264AC7FCB603690B80E532E313F8",
   "minLauncherVersion": "1.0.0"
 }
