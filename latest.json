@@ -1,8 +1,8 @@
 {
-  "version": "1.12.3",
-  "releasedAt": "2026-12-14",
-  "notes": "Waiter phones: the \"Back to menu\" button on the order panel (where submitted rounds are) is no longer hidden under the iPhone status bar, and stays at the top while you scroll. Close buttons on popups are kept clear of it too.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.12.3.zip",
-  "sha256": "D8F90DF9409337979E11BF8AC1019FB9D632264AC7FCB603690B80E532E313F8",
+  "version": "1.13.0",
+  "releasedAt": "2026-12-15",
+  "notes": "Waiters can fix an order taken on the wrong table: \"Move table / items\" moves the whole bill (combined with the other table's open bill if it has one) or just the ticked items to another table. Menu: new \"Takeaway\" switch per item - turned off, the item is dine-in only and can't be put on a takeaway order. Includes a database migration that runs automatically on update.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.13.0.zip",
+  "sha256": "443E126DDAC355EEA0BF4296E2A3982D0BAAD31AB404101729B271CE2546B7E4",
   "minLauncherVersion": "1.0.0"
 }
