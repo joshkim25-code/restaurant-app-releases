@@ -1,8 +1,8 @@
 {
-  "version": "1.13.0",
-  "releasedAt": "2026-12-15",
-  "notes": "Waiters can fix an order taken on the wrong table: \"Move table / items\" moves the whole bill (combined with the other table's open bill if it has one) or just the ticked items to another table. Menu: new \"Takeaway\" switch per item - turned off, the item is dine-in only and can't be put on a takeaway order. Includes a database migration that runs automatically on update.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.13.0.zip",
-  "sha256": "443E126DDAC355EEA0BF4296E2A3982D0BAAD31AB404101729B271CE2546B7E4",
+  "version": "1.14.0",
+  "releasedAt": "2026-12-16",
+  "notes": "Split bills: print each person's bill before they pay. Receipts show discounted prices clearly. Payment: type the amount paid to work out the tip, or the cash given to see the change. Kitchen tickets print TAKEAWAY and the table in large bold text. The app is now blocked without an active subscription.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.14.0.zip",
+  "sha256": "47B2808288661B6E86CE605361F57FE2F545FCBCAA8311EDBA9ADD0D93F6B2EE",
   "minLauncherVersion": "1.0.0"
 }
