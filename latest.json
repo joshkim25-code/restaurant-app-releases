@@ -1,8 +1,8 @@
 {
-  "version": "1.14.0",
+  "version": "1.14.1",
   "releasedAt": "2026-12-16",
-  "notes": "Split bills: print each person's bill before they pay. Receipts show discounted prices clearly. Payment: type the amount paid to work out the tip, or the cash given to see the change. Kitchen tickets print TAKEAWAY and the table in large bold text. The app is now blocked without an active subscription.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.14.0.zip",
-  "sha256": "47B2808288661B6E86CE605361F57FE2F545FCBCAA8311EDBA9ADD0D93F6B2EE",
+  "notes": "Close bill now fits on screen without scrolling and uses the full width. Tip choices are a dropdown.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.14.1.zip",
+  "sha256": "3234FF6185E7188014D39385975DCF511331DB50D2A84577B5B9DEA603486AE4",
   "minLauncherVersion": "1.0.0"
 }
