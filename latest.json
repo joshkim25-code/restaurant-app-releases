@@ -1,8 +1,8 @@
 {
-  "version": "1.14.1",
-  "releasedAt": "2026-12-16",
-  "notes": "Close bill now fits on screen without scrolling and uses the full width. Tip choices are a dropdown.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.14.1.zip",
-  "sha256": "3234FF6185E7188014D39385975DCF511331DB50D2A84577B5B9DEA603486AE4",
+  "version": "1.15.0",
+  "releasedAt": "2026-12-19",
+  "notes": "The app now uses the new servers (scjsystems.com); computers switch automatically. Waiter phones can discount and close bills, custom tip percentage. Phone line: fixed a call-breaking bug when talking over the assistant.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.15.0.zip",
+  "sha256": "016B55EBCEC07001F18BB3694DB43D7A825264D3707D0644A4849FD6BD17B2C1",
   "minLauncherVersion": "1.0.0"
 }
