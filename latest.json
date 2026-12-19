@@ -1,8 +1,8 @@
 {
-  "version": "1.15.1",
+  "version": "1.15.2",
   "releasedAt": "2026-12-19",
-  "notes": "Waiter phones now stay in sync: rounds submitted on one phone appear on the other phones within a few seconds, and the table list updates automatically.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.15.1.zip",
-  "sha256": "D7DC49239BD77A89B38F03639B8A43A065D4EF74740869D0EC8BDC14B9984F27",
+  "notes": "New \"Print order ticket\" switch in Settings > Receipts: turn it off to stop the receipt printer printing the full order ticket (kitchen/bar printers are unaffected).",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.15.2.zip",
+  "sha256": "380928F3EE8D1A3A00A16486821227926BFFA13C040F508D743C08DE9569EEB3",
   "minLauncherVersion": "1.0.0"
 }
