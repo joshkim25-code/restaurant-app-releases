@@ -1,8 +1,8 @@
 {
-  "version": "1.15.0",
+  "version": "1.15.1",
   "releasedAt": "2026-12-19",
-  "notes": "The app now uses the new servers (scjsystems.com); computers switch automatically. Waiter phones can discount and close bills, custom tip percentage. Phone line: fixed a call-breaking bug when talking over the assistant.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.15.0.zip",
-  "sha256": "016B55EBCEC07001F18BB3694DB43D7A825264D3707D0644A4849FD6BD17B2C1",
+  "notes": "Waiter phones now stay in sync: rounds submitted on one phone appear on the other phones within a few seconds, and the table list updates automatically.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.15.1.zip",
+  "sha256": "D7DC49239BD77A89B38F03639B8A43A065D4EF74740869D0EC8BDC14B9984F27",
   "minLauncherVersion": "1.0.0"
 }
