@@ -1,8 +1,8 @@
 {
-  "version": "1.16.1",
+  "version": "1.16.2",
   "releasedAt": "2026-12-21",
-  "notes": "Fixed: with waiter codes on, sending an order or closing a bill on the POS computer logged out before anything printed. It now prints first, then locks.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.16.1.zip",
-  "sha256": "BB72845FC73E1D16DDF0942002CDB87F0012E5589F6844412B48A67D84B95078",
+  "notes": "Logging the waiter out after sending an order or closing a bill is now off by default. Turn it on in Settings > Waiters if you want it.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.16.2.zip",
+  "sha256": "B17A43EF1D7170B0C1D89DCEDBE67C86D070B3DF7F1FC9F88E86C13D8D28DDBB",
   "minLauncherVersion": "1.0.0"
 }
