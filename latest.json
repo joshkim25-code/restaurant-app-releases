@@ -1,8 +1,8 @@
 {
-  "version": "1.16.0",
+  "version": "1.16.1",
   "releasedAt": "2026-12-21",
-  "notes": "Waiter codes: each waiter gets a 4-digit code for their phone and the POS computer, with shifts, and orders and bills record which waiter took them. New Settings > Waiters page (needs a manager code) to choose where codes are required and how long things stay unlocked. Manager role: only managers can reopen a paid bill. New report: tip split between waiters. Fixed Settings dropdowns and checkboxes that looked like they reverted after Save.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.16.0.zip",
-  "sha256": "01FB19BDE9A46D893B17313712058ACC76E8668E5EF32274132928EC42A79565",
+  "notes": "Fixed: with waiter codes on, sending an order or closing a bill on the POS computer logged out before anything printed. It now prints first, then locks.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.16.1.zip",
+  "sha256": "BB72845FC73E1D16DDF0942002CDB87F0012E5589F6844412B48A67D84B95078",
   "minLauncherVersion": "1.0.0"
 }
