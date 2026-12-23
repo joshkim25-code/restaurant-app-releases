@@ -1,8 +1,8 @@
 {
-  "version": "1.19.0",
+  "version": "1.20.0",
   "releasedAt": "2026-12-23",
-  "notes": "The stamp card reward can now be a discount: choose free item, % off or money off in Settings > Rewards.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.19.0.zip",
-  "sha256": "7D9904A9158D9CCAFCC9ACC70B37C1EB0F049DC422325D214F4225E324BF60D8",
+  "notes": "Manage rewards and members from the website too. Reports show card and cash revenue, and lost revenue is gone.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.20.0.zip",
+  "sha256": "2FFD85CE661EA24469B07E9E444129454130E01C16B79B11B4AEAA5E4630CF60",
   "minLauncherVersion": "1.0.0"
 }
