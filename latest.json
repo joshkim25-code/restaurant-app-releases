@@ -1,8 +1,8 @@
 {
-  "version": "1.18.0",
+  "version": "1.19.0",
   "releasedAt": "2026-12-23",
-  "notes": "Stamps can now expire (set the months in Settings > Rewards), and you can delete a member.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.18.0.zip",
-  "sha256": "B63C06AD54375BEC0F25F2BCCEECA282AF36FAE85287CB279E3954557880E424",
+  "notes": "The stamp card reward can now be a discount: choose free item, % off or money off in Settings > Rewards.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.19.0.zip",
+  "sha256": "7D9904A9158D9CCAFCC9ACC70B37C1EB0F049DC422325D214F4225E324BF60D8",
   "minLauncherVersion": "1.0.0"
 }
