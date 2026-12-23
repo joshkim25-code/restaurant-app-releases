@@ -1,8 +1,8 @@
 {
-  "version": "1.20.0",
+  "version": "1.21.0",
   "releasedAt": "2026-12-23",
-  "notes": "Manage rewards and members from the website too. Reports show card and cash revenue, and lost revenue is gone.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.20.0.zip",
-  "sha256": "2FFD85CE661EA24469B07E9E444129454130E01C16B79B11B4AEAA5E4630CF60",
+  "notes": "Add one-off items that are not on the menu, box-style buttons, and press-and-hold to delete.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.21.0.zip",
+  "sha256": "46E5B73585639DD6E974CA268FC97DC5A73FF6F7D8316899C6EA6089BF622CBB",
   "minLauncherVersion": "1.0.0"
 }
