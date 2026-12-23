@@ -1,8 +1,8 @@
 {
-  "version": "1.17.0",
-  "releasedAt": "2026-12-22",
-  "notes": "Rewards redesigned: one card per customer, email sign-up, your own colour and logo, and Apple Wallet. Write your table and counter tags again from Settings > Rewards.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.17.0.zip",
-  "sha256": "D1283FCA34E0574CBAE8B24B83C8DE0F8C05E46F8CCDB095FE23AE492129A26C",
+  "version": "1.18.0",
+  "releasedAt": "2026-12-23",
+  "notes": "Stamps can now expire (set the months in Settings > Rewards), and you can delete a member.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.18.0.zip",
+  "sha256": "B63C06AD54375BEC0F25F2BCCEECA282AF36FAE85287CB279E3954557880E424",
   "minLauncherVersion": "1.0.0"
 }
