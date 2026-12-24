@@ -1,8 +1,8 @@
 {
-  "version": "1.22.0",
-  "releasedAt": "2026-12-23",
-  "notes": "Stamp expiry can be set in weeks as well as months.",
-  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.22.0.zip",
-  "sha256": "30E793C9E716F2C8CDEB6981231FD8DCCE681D64A49E5FE27CB589E61D08958F",
+  "version": "1.23.0",
+  "releasedAt": "2026-12-24",
+  "notes": "UK phone numbers: apply for a UK mobile number in Settings > Phone Reservations.",
+  "downloadUrl": "https://raw.githubusercontent.com/joshkim25-code/restaurant-app-releases/main/releases/restaurant-app-1.23.0.zip",
+  "sha256": "E395630169ED6241AFC1823DCBBBAAEC3F99EC4BDCBBC6013CC00EBDA8B7BA8E",
   "minLauncherVersion": "1.0.0"
 }
